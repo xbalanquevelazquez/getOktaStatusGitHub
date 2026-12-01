@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T22:55:02.387Z",
+  "updatedAt": "2026-12-01T11:35:09.641Z",
   "data": {
     "todayStatus": [
       {
@@ -7,7 +7,7 @@
         "status": "System Operational",
         "nivel": 0,
         "statusIcon": "icon-Success",
-        "lastUpdate": "Last updated 2:55pm PST"
+        "lastUpdate": "Last updated 3:35am PST"
       }
     ],
     "services": [
@@ -126,6 +126,6 @@
         "statusIcon": "icon-Success"
       }
     ],
-    "timestamp": "2026-11-30T22:54:59.391Z"
+    "timestamp": "2026-12-01T11:35:06.440Z"
   }
 }
