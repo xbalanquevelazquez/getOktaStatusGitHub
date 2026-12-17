@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-17T01:20:21.621Z",
+  "updatedAt": "2026-12-17T07:39:18.050Z",
   "data": {
     "todayStatus": [
       {
         "name": "todayStatus",
-        "status": "System Operational",
+        "status": "Service Degradation",
         "nivel": 0,
-        "statusIcon": "icon-Success",
-        "lastUpdate": "Last updated 5:20pm PST"
+        "statusIcon": "icon-Alert",
+        "lastUpdate": "Last updated 11:37pm PST"
       }
     ],
     "services": [
       {
         "name": "Okta Services",
-        "status": "Operational",
+        "status": "Service Degradation",
         "nivel": 1,
-        "statusIcon": "icon-Success"
+        "statusIcon": "icon-Alert"
       },
       {
         "name": "Core Platform",
-        "status": "Operational",
+        "status": "Service Degradation",
         "nivel": 2,
-        "statusIcon": "icon-Success"
+        "statusIcon": "icon-Alert"
       },
       {
         "name": "Access Gateway",
@@ -126,6 +126,6 @@
         "statusIcon": "icon-Success"
       }
     ],
-    "timestamp": "2026-12-17T01:20:17.830Z"
+    "timestamp": "2026-12-17T07:39:14.330Z"
   }
 }
